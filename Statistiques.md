@@ -1,7 +1,7 @@
 # Statistiques de visites
 
 ## Principe
-Le compteur **GoatCounter** (sans cookie, sans IP stockée en clair) compte les visites. Deux fois par heure (et à chaque modification de la vitrine), un workflow GitHub récupère, un workflow GitHub récupère les chiffres, les **chiffre** (PBKDF2-SHA256 600 000 itérations, AES-256-GCM) et enregistre `data.json`. Sans la phrase secrète, personne ne peut les lire, même si le dépôt est public.
+Le compteur **GoatCounter** (sans cookie, sans IP stockée en clair) compte les visites. Deux fois par heure (et à chaque modification de la vitrine), un workflow GitHub récupère les chiffres, les **chiffre** (PBKDF2-SHA256 600 000 itérations, AES-256-GCM) et enregistre `data.json`. Sans la phrase secrète, personne ne peut les lire, même si le dépôt est public.
 
 ## Lire les chiffres
 Ouvre le tableau de bord, tape ta phrase secrète, et coche « Se souvenir sur cet appareil » seulement sur ton propre appareil.
